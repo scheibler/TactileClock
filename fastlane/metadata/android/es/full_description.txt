@@ -56,47 +56,24 @@ Funciones adicionales
 
 Conflicto de doble clic
 
-TactileClock se activa presionando dos veces rápidamente el botón de encendido.
-Esto puede entrar en conflicto con la acción 'integrada' de doble clic de tu dispositivo Android.
-Por ejemplo, un dispositivo Google Pixel normalmente abre la cámara cuando se
-presiona dos veces el botón de encendido; un dispositivo Samsung, en cambio, puede crear una captura de pantalla.
-
-Si ya tienes configurada una acción al hacer doble clic en el botón de encendido de tu dispositivo, puedes resolver el
-conflicto con una de las siguientes tres opciones.
+Muchos dispositivos tienen su propia acción para el doble clic en el botón de encendido. Un Google Pixel abre la cámara,
+un dispositivo Samsung puede hacer una captura de pantalla. Hay tres formas de usar TactileClock de todos modos.
 
 
-Opción 1: Desactiva la acción 'integrada' de doble clic de tu dispositivo.
+Opción 1: Desactiva la acción integrada de tu dispositivo.
 
-  * Google Pixel: (Ajustes > Sistema > Gestos > Abrir cámara rápidamente)
-  * Samsung Galaxy: (Ajustes > Funciones avanzadas > Botón lateral > Presionar dos veces)
-  * Otros dispositivos pueden requerir ajustes diferentes para desactivar la acción de doble clic.
-
-Una vez desactivada la acción 'integrada' de doble clic, presionar dos veces el
-botón de encendido activará la acción de TactileClock.
+* Google Pixel: Ajustes > Sistema > Gestos > Abrir cámara rápidamente
+* Samsung Galaxy: Ajustes > Funciones avanzadas > Botón lateral > Presionar dos veces
 
 
-Opción 2: Configura TactileClock para un doble clic largo.
+Opción 2: Usa un doble clic lento.
 
-Esto permite que coexistan la acción 'integrada' de doble clic y la
-acción de doble clic de TactileClock.
-
-    1. Abre TactileClock
-    2. Desliza hacia la izquierda para mostrar la pantalla 'Shortcut'.
-    3. Cambia el 'Intervalo de clic:'.
-         3a. Establece 'Desde:' en 500ms.
-         3b. Establece 'Hasta:' en 1500ms.
-
-Los valores indicados arriba para `Desde:` y `Hasta:` deberían funcionar, pero pueden
-necesitar ajustes para obtener resultados óptimos en tu dispositivo. Después de la configuración,
-un doble clic rápido activará la acción 'integrada' de tu dispositivo, mientras que un doble
-clic lento activará la acción de TactileClock.
+En TactileClock, abre la pestaña 'Atajo' y ajusta el intervalo de clic a 'Desde: 500 ms' y 'Hasta: 1500 ms'.
+Así, un doble clic rápido activa la acción integrada y uno lento la vibración de la hora.
+Ajusta los valores a tu dispositivo si es necesario.
 
 
-Opción 3: Usa Tasker para activar la vibración de la hora con eventos personalizados
+Opción 3: Usa [Tasker](https://play.google.com/store/apps/details?id=net.dinglisch.android.taskerm) para activar la vibración de la hora
+con botones de hardware, agitando el dispositivo, etiquetas NFC u otros eventos.
 
-Usa [Tasker](https://play.google.com/store/apps/details?id=net.dinglisch.android.taskerm) para activar la vibración de la hora
-mediante botones de hardware, agitar el dispositivo, etiquetas NFC u otros eventos compatibles con tu teléfono.
-
-Para configurar esto, crea una nueva tarea en la aplicación Tasker, selecciona un evento y luego añade la acción de
-vibración de hora de TactileClock desde la categoría "Plugin".
-
+Crea una tarea en Tasker, elige un evento y añade la acción de TactileClock de la categoría "Plugin".

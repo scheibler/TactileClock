@@ -1,0 +1,2 @@
+- Tamaño de la aplicación reducido
+- Mejoras de la interfaz: áreas táctiles más grandes, espaciado y encabezados uniformes

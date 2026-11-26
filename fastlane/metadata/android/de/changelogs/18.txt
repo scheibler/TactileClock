@@ -1,0 +1,2 @@
+- Kleinere App-Größe
+- UI-Verbesserungen: größere Touch-Flächen, einheitliche Abstände und Überschriften

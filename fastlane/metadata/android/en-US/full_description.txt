@@ -56,47 +56,24 @@ Additional features
 
 Double-click conflict
 
-TactileClock is triggered by clicking the power button twice in quick succession.
-This may conflict with the 'built-in' double-click action of your Android device.
-For example, a Google Pixel device will typically launch the camera when the
-power button is double-clicked; a Samsung device may take a screenshot when
-the power button is double-clicked.
-
-If your device has a 'built-in' action when the power button is double-clicked,
-there are three options to get TactileClock working.
+Many devices have their own action for a double-click on the power button. A Google Pixel opens the camera,
+a Samsung device may take a screenshot. There are three ways to use TactileClock anyway.
 
 
-Option 1: Disable the 'built-in' double-click action of your device.
+Option 1: Disable the built-in action of your device.
 
-  * Google Pixel: (Settings > System > Gestures > Quickly open camera)
-  * Samsung Galaxy: (Settings > Advanced Features > Side Button > Double Press)
-  * Other devices may require different settings to disable the double-click action.
-
-Once the 'built-in' double-click action has been disabled, double-clicking the
-power button will trigger the TactileClock action.
+* Google Pixel: Settings > System > Gestures > Quickly open camera
+* Samsung Galaxy: Settings > Advanced Features > Side Button > Double Press
 
 
-Option 2: Configure TactileClock to trigger after a long double-click.
+Option 2: Use a slow double-click.
 
-This will allow the 'built-in' double-click action to co-exist with the
-TactileClock double-click action.
-
-    1. Open TactileClock
-    2. Swipe left to show the 'Shortcut' screen.
-    3. Modify the 'Click Interval:'.
-         3a. Set 'From:' to be 500ms.
-         3b. Set 'To:' to be 1500ms.
-
-The `From:` and `To:` values specified above should work, but may need to be
-adjusted for optimal results on your device. Once configured, a fast
-double-click will trigger your devices 'built-in' action, while a slow
-double-click will trigger the TactileClock action.
+In TactileClock, open the 'Shortcut' tab and set the click interval to 'From: 500 ms' and 'To: 1500 ms'.
+Then a fast double-click starts the built-in action and a slow one the time vibration.
+Adjust the values for your device if necessary.
 
 
-Option 3: Use Tasker to trigger time vibration with custom events
+Option 3: Use [Tasker](https://play.google.com/store/apps/details?id=net.dinglisch.android.taskerm) to trigger the time vibration
+from hardware buttons, shaking, NFC tags or other events.
 
-Use [Tasker](https://play.google.com/store/apps/details?id=net.dinglisch.android.taskerm) to trigger time vibration
-from hardware buttons, device shake, NFC tags, or any other event your phone supports.
-
-To set this up, create a new task in the Tasker-app, choose an event and then add TactileClock's vibrate-time action from the "Plugin" category.
-
+Create a task in Tasker, choose an event and add the TactileClock action from the "Plugin" category.

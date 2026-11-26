@@ -51,52 +51,30 @@ Weitere Funktionen
 * Zeitvibration mit [Tasker](https://play.google.com/store/apps/details?id=net.dinglisch.android.taskerm) auslösen (siehe unten für Details)
 * Entscheide, was passieren soll, wenn der Bildschirm beim Doppelklick eingeschaltet ist. Du kannst zwischen einer
   Warnvibration und dem Vibrieren der Uhrzeit wählen.
-* Die App startet automatisch nach Dem Neustart des Systems.
+* Die App startet automatisch nach dem Neustart des Systems.
 
 
 
 Doppelklick-Konflikt
 
-TactileClock wird durch zweimaliges schnelles Drücken des Power-Buttons ausgelöst.
-Dies kann mit der 'integrierten' Doppelklick-Aktion deines Android-Geräts in Konflikt geraten.
-Beispielsweise öffnet ein Google Pixel-Gerät normalerweise die Kamera, wenn der
-Power-Button doppelt gedrückt wird; ein Samsung-Gerät erstellt hingegen möglicherweise einen Screenshot.
-
-Wenn du auf deinem Gerät bereits eine Aktion beim Doppelklick auf den Power-Button eingerichtet hast, kannst du den
-Konflikt mit einer der folgenden drei Optionen beheben.
+Viele Geräte haben eine eigene Aktion für den Doppelklick auf den Power-Button. Ein Google Pixel öffnet die Kamera,
+ein Samsung-Gerät erstellt eventuell einen Screenshot. Es gibt drei Wege, TactileClock trotzdem zu nutzen.
 
 
-Option 1: Deaktiviere die 'integrierte' Doppelklick-Aktion deines Geräts.
+Option 1: Deaktiviere die integrierte Aktion deines Geräts.
 
-  * Google Pixel: (Einstellungen > System > Gesten > Kamera schnell öffnen)
-  * Samsung Galaxy: (Einstellungen > Erweiterte Funktionen > Seitentaste > Doppeltes Drücken)
-  * Andere Geräte erfordern möglicherweise andere Einstellungen, um die Doppelklick-Aktion zu deaktivieren.
-
-Sobald die 'integrierte' Doppelklick-Aktion deaktiviert wurde, löst ein Doppelklick auf den
-Power-Button die TactileClock-Aktion aus.
+* Google Pixel: Einstellungen > System > Gesten > Kamera schnell öffnen
+* Samsung Galaxy: Einstellungen > Erweiterte Funktionen > Seitentaste > Doppeltes Drücken
 
 
-Option 2: Konfiguriere TactileClock für einen langen Doppelklick.
+Option 2: Verwende einen langsamen Doppelklick.
 
-Dies ermöglicht das Nebeneinander der 'integrierten' Doppelklick-Aktion und der
-TactileClock-Doppelklick-Aktion.
-
-    1. Öffne TactileClock
-    2. Wische nach links, um den 'Shortcut'-Bildschirm anzuzeigen.
-    3. Ändere das 'Klick-Intervall:'.
-         3a. Setze 'Von:' auf 500ms.
-         3b. Setze 'Bis:' auf 1500ms.
-
-Die oben angegebenen Werte für `Von:` und `Bis:` sollten funktionieren, müssen aber
-möglicherweise für optimale Ergebnisse auf deinem Gerät angepasst werden. Nach der Konfiguration
-löst ein schneller Doppelklick die 'integrierte' Aktion deines Geräts aus, während ein langsamer
-Doppelklick die TactileClock-Aktion auslöst.
+Öffne in TactileClock den Tab 'Shortcut' und setze das Klickintervall auf 'Von: 500 ms' und 'Bis: 1500 ms'.
+Dann löst ein schneller Doppelklick die integrierte Aktion aus und ein langsamer die Uhrzeitvibration.
+Passe die Werte bei Bedarf an dein Gerät an.
 
 
-Option 3: Verwende Tasker, um die Zeitvibration mit benutzerdefinierten Ereignissen auszulösen
+Option 3: Verwende [Tasker](https://play.google.com/store/apps/details?id=net.dinglisch.android.taskerm), um die Uhrzeitvibration
+über Hardware-Tasten, Schütteln, NFC-Tags oder andere Ereignisse auszulösen.
 
-Verwende [Tasker](https://play.google.com/store/apps/details?id=net.dinglisch.android.taskerm), um die Zeitvibration
-über Hardware-Tasten, Geräteschütteln, NFC-Tags oder andere von deinem Telefon unterstützte Ereignisse auszulösen.
-
-Um dies einzurichten, erstelle eine neue Aufgabe in der Tasker-App, wähle ein Ereignis und füge dann die Zeitvibrations-Aktion von TactileClock aus der "Plugin" Kategorie hinzu.
-
+Erstelle in Tasker eine Aufgabe, wähle ein Ereignis und füge die TactileClock-Aktion aus der Kategorie "Plugin" hinzu.

@@ -2,6 +2,23 @@
 
 
 
+## v2.6.3: Released at 2026-11-26
+
+- Enable R8 code and resource shrinking: APK size reduced from 6.3 MB to 1.2 MB
+- Update Android Gradle plugin to 9.5.3, Gradle to 9.9.2 and dependencies
+- Larger horizontal screen margin and consistent spacing between elements
+- Dialog content aligned with the dialog title
+- Info screen: source code link replaced by a button, app name shown as heading, missing space after "Version:" added
+- Tab bar: indicator in heading color, tab names without all caps and in larger text, tabs fill the whole width
+- Headings: uniform style with more space above, no trailing colons
+- Headings are announced as headings by screen readers on Android 8 and older too
+- Touch targets of at least 48dp for switches, radio buttons and sliders
+- Clock tab: vibration switch renamed to "Enable vibration"
+- Settings: test panel at the bottom no longer covers the last settings
+- Fix typo in German info screen
+
+
+
 ## v2.6.2: Released at 2026-06-23
 
 - Rebuild .apk because reproducible build failed for version 2.6.1 on f-droid
