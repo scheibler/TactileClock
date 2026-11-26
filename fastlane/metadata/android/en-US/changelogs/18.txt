@@ -1,3 +1,4 @@
 - Smaller app size
 - UI fixes: larger touch targets, consistent spacing and headings
 - Fix crash of the Tasker action
+- Landscape: content no longer covered by the camera cutout

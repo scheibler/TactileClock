@@ -9,6 +9,7 @@ import de.eric_scheibler.tactileclock.R;
 import android.view.ViewGroup.MarginLayoutParams;
 import android.view.View;
 import androidx.core.view.ViewCompat;
+import androidx.core.view.ViewGroupCompat;
 import androidx.core.view.WindowInsetsCompat;
 import androidx.core.view.WindowCompat;
 import timber.log.Timber;
@@ -48,6 +49,8 @@ public abstract class AbstractActivity extends AppCompatActivity implements Frag
         super.onCreate(savedInstanceState);
         EdgeToEdge.enable(this);
         setContentView(getLayoutResourceId());
+        // Android 10 and older: insets consumed by one view would not reach its siblings (e.g. the navigation drawer)
+        ViewGroupCompat.installCompatInsetsDispatch(getWindow().getDecorView());
         settingsManagerInstance = SettingsManager.getInstance();
         getSupportFragmentManager()
             .setFragmentResultListener(
@@ -56,17 +59,25 @@ public abstract class AbstractActivity extends AppCompatActivity implements Frag
             ? savedInstanceState.getBoolean(KEY_FIRST_APP_START_AND_HELP_DIALOG_IS_OPEN)
             : false;
 
-        // margin for system bars at the top and bottom of the screen
+        // margin for system bars and display cutout on all sides of the screen
+        // left and right matter in landscape mode (camera cutout, 3-button navigation bar)
         View rootView = findViewById(getRootViewResId());
         ViewCompat.setOnApplyWindowInsetsListener(rootView, (v, windowInsets) -> {
-            Insets insets = windowInsets.getInsets(WindowInsetsCompat.Type.systemBars());
+            Insets insets = getSystemBarAndCutoutInsets(windowInsets);
             Timber.d("insets: %1$s", insets);
             MarginLayoutParams mlp = (MarginLayoutParams) v.getLayoutParams();
+            mlp.leftMargin = insets.left;
             mlp.topMargin = insets.top;
+            mlp.rightMargin = insets.right;
             mlp.bottomMargin = insets.bottom;
             v.setLayoutParams(mlp);
             return WindowInsetsCompat.CONSUMED;
         });
+    }
+
+    public static Insets getSystemBarAndCutoutInsets(WindowInsetsCompat windowInsets) {
+        return windowInsets.getInsets(
+                WindowInsetsCompat.Type.systemBars() | WindowInsetsCompat.Type.displayCutout());
     }
 
     @Override public void onFragmentResult(@NonNull String requestKey, @NonNull Bundle bundle) {

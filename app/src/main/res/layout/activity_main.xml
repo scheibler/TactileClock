@@ -48,7 +48,6 @@
         android:layout_width="wrap_content"
         android:layout_height="match_parent"
         android:layout_gravity="start"
-        android:layout_marginTop="?attr/actionBarSize"
         android:paddingTop="@dimen/spacingSmall"
         app:menu="@menu/menu_navigation_drawer" />
 

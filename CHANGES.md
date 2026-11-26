@@ -17,6 +17,7 @@
 - Settings: test panel at the bottom no longer covers the last settings
 - Fix typo in German info screen
 - Fix crash of the Tasker action and the launcher shortcut when the power button shortcut and the watch are off
+- Landscape: content and menu no longer covered by the camera cutout or the navigation bar
 
 
 

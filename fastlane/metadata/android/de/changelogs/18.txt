@@ -1,3 +1,4 @@
 - Kleinere App-Größe
 - UI-Verbesserungen: größere Touch-Flächen, einheitliche Abstände und Überschriften
 - Absturz der Tasker-Aktion behoben
+- Querformat: Inhalt nicht mehr von der Kameraaussparung verdeckt

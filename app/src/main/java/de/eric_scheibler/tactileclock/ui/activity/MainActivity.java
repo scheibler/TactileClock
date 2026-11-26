@@ -13,7 +13,9 @@ import android.view.MenuItem;
 import androidx.appcompat.app.ActionBarDrawerToggle;
 import androidx.appcompat.widget.Toolbar;
 
+import androidx.core.graphics.Insets;
 import androidx.core.view.GravityCompat;
+import androidx.core.view.ViewCompat;
 
 import androidx.drawerlayout.widget.DrawerLayout;
 
@@ -56,6 +58,16 @@ public class MainActivity extends AbstractActivity {
         drawerLayout = (DrawerLayout) findViewById(R.id.drawerLayout);
         navigationView = (NavigationView) findViewById(R.id.navigationView);
         navigationView.setItemIconTintList(null);
+
+        // edge-to-edge: the NavigationView handles the status bar itself, but not a display cutout at the side
+        // so pad the drawer content on the left (landscape mode) and pass the insets on unchanged
+        ViewCompat.setOnApplyWindowInsetsListener(drawerLayout, (v, windowInsets) -> {
+            Insets insets = getSystemBarAndCutoutInsets(windowInsets);
+            navigationView.setPadding(
+                    insets.left, navigationView.getPaddingTop(),
+                    navigationView.getPaddingRight(), navigationView.getPaddingBottom());
+            return windowInsets;
+        });
 
         // Setup click events on the Navigation View Items.
         navigationView.setNavigationItemSelectedListener(new NavigationView.OnNavigationItemSelectedListener() {
