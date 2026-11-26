@@ -161,6 +161,10 @@ public class TactileClockService extends Service {
                 lastActivation = System.currentTimeMillis();
 
             } else if (ACTION_VIBRATE_TIME.equals(intent.getAction())) {
+                // started with startForegroundService() by the launcher shortcut and the Tasker plugin
+                // the service must enter the foreground state, even if the power button shortcut and the watch are off
+                // otherwise Android kills the app (ForegroundServiceDidNotStartInTimeException)
+                startForegroundService();
                 handler.postDelayed(() -> {
                     vibrateTime(false, false, false);
                 }, getInitializationDelay());
@@ -328,9 +332,13 @@ public class TactileClockService extends Service {
         Helper.vibratePattern(pattern);
 
         // send vibration finished broadcast
+        // and stop the service, if it was only started for this vibration
         handler.postDelayed(() -> {
             LocalBroadcastManager.getInstance(TactileClockService.this)
                 .sendBroadcast(new Intent(VIBRATION_FINISHED));
+            if (shouldDestroyService()) {
+                destroyService();
+            }
         }, totalDuration + 500l);
     }
 
