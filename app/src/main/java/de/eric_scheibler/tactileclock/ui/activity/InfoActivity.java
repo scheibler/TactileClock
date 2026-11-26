@@ -1,14 +1,15 @@
 package de.eric_scheibler.tactileclock.ui.activity;
 
-import android.os.Build;
+import android.content.ActivityNotFoundException;
+import android.content.Intent;
+
+import android.net.Uri;
+
 import android.os.Bundle;
 
-import android.text.Html;
-import android.text.SpannableString;
-import android.text.Spanned;
-import android.text.method.LinkMovementMethod;
-
+import android.widget.Button;
 import android.widget.TextView;
+import android.widget.Toast;
 
 import androidx.appcompat.widget.Toolbar;
 
@@ -36,7 +37,7 @@ public class InfoActivity extends AbstractActivity {
         TextView labelApplicationVersion = (TextView) findViewById(R.id.labelApplicationVersion);
         labelApplicationVersion.setText(
                 String.format(
-                    "%1$s%2$s",
+                    "%1$s: %2$s",
                     getResources().getString(R.string.labelApplicationVersion),
                     settingsManagerInstance.getApplicationVersion())
                 );
@@ -44,32 +45,24 @@ public class InfoActivity extends AbstractActivity {
         TextView labelEmailAddress = (TextView) findViewById(R.id.labelEmailAddress);
         labelEmailAddress.setText(
                 String.format(
+                    "%1$s: %2$s",
                     getResources().getString(R.string.labelEmailAddress),
                     BuildConfig.CONTACT_EMAIL_ADDRESS)
                 );
 
-        TextView labelWebsite = (TextView) findViewById(R.id.labelWebsite);
-        labelWebsite.setMovementMethod(LinkMovementMethod.getInstance());
-        labelWebsite.setText(
-                fromHtml(
-                    String.format(
-                        getResources().getString(R.string.labelWebsite),
-                        BuildConfig.PROJECT_WEBSITE)
-                    )
-                );
+        configureIntentButton(
+                (Button) findViewById(R.id.buttonSourceCode),
+                new Intent(Intent.ACTION_VIEW, Uri.parse(BuildConfig.PROJECT_WEBSITE)));
     }
 
-    @SuppressWarnings("deprecation")
-    private static Spanned fromHtml(String html){
-        if (html == null) {
-            return new SpannableString("");
-        } else if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.N) {
-            // FROM_HTML_MODE_LEGACY is the behaviour that was used for versions below android N
-            // we are using this flag to give a consistent behaviour
-            return Html.fromHtml(html, Html.FROM_HTML_MODE_LEGACY);
-        } else {
-            return Html.fromHtml(html);
-        }
+    private void configureIntentButton(Button button, final Intent intent) {
+        button.setOnClickListener(view -> {
+            try {
+                startActivity(intent);
+            } catch (ActivityNotFoundException e) {
+                Toast.makeText(InfoActivity.this, e.getMessage(), Toast.LENGTH_LONG).show();
+            }
+        });
     }
 
 }

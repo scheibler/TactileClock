@@ -1,13 +1,14 @@
 <?xml version="1.0" encoding="utf-8"?>
 <ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
     android:layout_width="match_parent"
-    android:layout_height="match_parent" >
+    android:layout_height="match_parent"
+    android:paddingStart="?android:attr/dialogPreferredPadding"
+    android:paddingEnd="?android:attr/dialogPreferredPadding" >
 
     <LinearLayout
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:orientation="vertical"
-        android:layout_marginHorizontal="10dp">
+        android:orientation="vertical" >
 
 
         <!-- general information -->
@@ -15,57 +16,55 @@
         <TextView
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:layout_marginTop="8dp"
+            android:layout_marginTop="@dimen/spacingMedium"
             android:focusable="true"
             android:text="@string/labelApplicationDescription1" />
 
 
         <!-- how it works -->
 
-        <TextView
+        <de.eric_scheibler.tactileclock.ui.view.HeadingTextView
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:layout_marginTop="16dp"
             android:focusable="true"
             android:text="@string/labelHowItWorksHeading"
-            android:theme="@style/HeadingTextView" />
+            style="@style/HeadingTextView" />
 
         <TextView
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:layout_marginTop="5dp"
+            android:layout_marginTop="@dimen/spacingSmall"
             android:focusable="true"
             android:text="@string/labelDoubleClickDescription1" />
 
         <TextView
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:layout_marginTop="5dp"
+            android:layout_marginTop="@dimen/spacingSmall"
             android:focusable="true"
             android:text="@string/labelVibrationPatternDescription1" />
 
         <TextView
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:layout_marginTop="5dp"
+            android:layout_marginTop="@dimen/spacingSmall"
             android:focusable="true"
             android:text="@string/labelVibrationPatternDescription2" />
 
 
         <!-- time format examples -->
 
-        <TextView
+        <de.eric_scheibler.tactileclock.ui.view.HeadingTextView
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:layout_marginTop="8dp"
             android:focusable="true"
             android:text="@string/labelTimeFormatExampleHeading"
-            android:theme="@style/HeadingTextView" />
+            style="@style/HeadingTextView" />
 
         <TextView
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:layout_marginTop="4dp"
+            android:layout_marginTop="@dimen/spacingSmall"
             android:focusable="true"
             android:fontFamily="serif-monospace"
             android:text="@string/labelTimeFormatExample1" />
@@ -101,32 +100,31 @@
 
         <!-- time format explanation -->
 
-        <TextView
+        <de.eric_scheibler.tactileclock.ui.view.HeadingTextView
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:layout_marginTop="8dp"
             android:focusable="true"
             android:text="@string/labelTimeFormatExplanationHeading"
-            android:theme="@style/HeadingTextView" />
+            style="@style/HeadingTextView" />
 
         <TextView
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:layout_marginTop="4dp"
+            android:layout_marginTop="@dimen/spacingSmall"
             android:focusable="true"
             android:text="@string/labelTimeFormatExplanation1" />
 
         <TextView
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:layout_marginTop="4dp"
+            android:layout_marginTop="@dimen/spacingSmall"
             android:focusable="true"
             android:text="@string/labelTimeFormatExplanation2" />
 
         <TextView
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:layout_marginTop="4dp"
+            android:layout_marginTop="@dimen/spacingSmall"
             android:focusable="true"
             android:text="@string/labelTimeFormatExplanation3" />
 
@@ -134,85 +132,83 @@
 
         <!-- gaps -->
 
-        <TextView
+        <de.eric_scheibler.tactileclock.ui.view.HeadingTextView
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:layout_marginTop="8dp"
             android:focusable="true"
             android:text="@string/labelTimeFormatGapHeading"
-            android:theme="@style/HeadingTextView" />
+            style="@style/HeadingTextView" />
 
         <TextView
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:layout_marginTop="4dp"
+            android:layout_marginTop="@dimen/spacingSmall"
             android:focusable="true"
             android:text="@string/labelTimeFormatGapDescription" />
 
         <TextView
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:layout_marginTop="4dp"
+            android:layout_marginTop="@dimen/spacingSmall"
             android:focusable="true"
             android:text="@string/labelTimeFormatGap1" />
 
         <TextView
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:layout_marginTop="4dp"
+            android:layout_marginTop="@dimen/spacingSmall"
             android:focusable="true"
             android:text="@string/labelTimeFormatGap2" />
 
         <TextView
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:layout_marginTop="4dp"
+            android:layout_marginTop="@dimen/spacingSmall"
             android:focusable="true"
             android:text="@string/labelTimeFormatGap3" />
 
 
         <!-- additional features -->
 
-        <TextView
+        <de.eric_scheibler.tactileclock.ui.view.HeadingTextView
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:layout_marginTop="16dp"
             android:focusable="true"
             android:text="@string/labelAdditionalFeaturesHeading"
-            android:theme="@style/HeadingTextView" />
+            style="@style/HeadingTextView" />
 
         <TextView
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:layout_marginTop="4dp"
+            android:layout_marginTop="@dimen/spacingSmall"
             android:focusable="true"
             android:text="@string/labelAdditionalFeaturesDescription1" />
 
         <TextView
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:layout_marginTop="4dp"
+            android:layout_marginTop="@dimen/spacingSmall"
             android:focusable="true"
             android:text="@string/labelAdditionalFeaturesDescription2" />
 
         <TextView
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:layout_marginTop="4dp"
+            android:layout_marginTop="@dimen/spacingSmall"
             android:focusable="true"
             android:text="@string/labelAdditionalFeaturesDescription3" />
 
         <TextView
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:layout_marginTop="4dp"
+            android:layout_marginTop="@dimen/spacingSmall"
             android:focusable="true"
             android:text="@string/labelAdditionalFeaturesDescription4" />
 
         <TextView
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:layout_marginTop="4dp"
+            android:layout_marginTop="@dimen/spacingSmall"
             android:focusable="true"
             android:text="@string/labelAdditionalFeaturesDescription5" />
 

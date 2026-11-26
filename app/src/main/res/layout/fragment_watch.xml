@@ -13,42 +13,40 @@
             android:id="@+id/buttonStartWatch"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:textSize="@dimen/textSizeHeading"
+            android:textSize="@dimen/largeTextSize"
             android:text="@string/buttonStartWatch" />
 
         <TextView
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:focusable="true"
-            android:layout_marginTop="4dp"
+            android:layout_marginTop="@dimen/spacingSmall"
             android:text="@string/labelWatchFragmentDescription" />
 
 
         <!-- vibration options -->
 
-        <TextView
+        <de.eric_scheibler.tactileclock.ui.view.HeadingTextView
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:focusable="true"
-            android:layout_marginTop="20dp"
             android:text="@string/labelWatchVibrationOptions"
-            android:theme="@style/HeadingTextView" />
+            style="@style/HeadingTextView" />
 
         <androidx.appcompat.widget.SwitchCompat
             android:id="@+id/switchEnableVibration"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:checked="true"
-            android:minHeight="@dimen/minHeight"
-            android:layout_marginTop="4dp"
+            android:layout_marginTop="@dimen/spacingSmall"
             android:text="@string/buttonEnableVibration" />
 
         <LinearLayout
             android:id="@+id/containerVibrationOptions"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:padding="15dp"
-            android:layout_marginTop="4dp"
+            android:paddingStart="@dimen/spacingLarge"
+            android:layout_marginTop="@dimen/spacingSmall"
             android:orientation="vertical" >
 
             <Button
@@ -61,56 +59,50 @@
                 android:id="@+id/buttonWatchOnlyVibrateMinutes"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:minHeight="@dimen/minHeight"
                 android:text="@string/buttonWatchOnlyVibrateMinutes" />
 
             <androidx.appcompat.widget.SwitchCompat
                 android:id="@+id/buttonWatchStartAtNextFullHour"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:minHeight="@dimen/minHeight"
                 android:text="@string/buttonWatchStartAtNextFullHour" />
 
             <androidx.appcompat.widget.SwitchCompat
                 android:id="@+id/buttonWatchAnnouncementVibration"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:minHeight="@dimen/minHeight"
                 android:text="@string/buttonWatchAnnouncementVibration" />
         </LinearLayout>
 
 
         <!--- sound options -->
 
-        <TextView
+        <de.eric_scheibler.tactileclock.ui.view.HeadingTextView
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:focusable="true"
-            android:layout_marginTop="20dp"
             android:text="@string/labelWatchSoundOptions"
-            android:theme="@style/HeadingTextView" />
+            style="@style/HeadingTextView" />
 
         <androidx.appcompat.widget.SwitchCompat
             android:id="@+id/buttonPlayGTS"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:minHeight="@dimen/minHeight"
-            android:layout_marginTop="4dp"
+            android:layout_marginTop="@dimen/spacingSmall"
             android:text="@string/buttonPlayGTS" />
 
         <LinearLayout
             android:id="@+id/containerGTSOptions"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:padding="15dp"
-            android:layout_marginTop="4dp"
+            android:paddingStart="@dimen/spacingLarge"
+            android:layout_marginTop="@dimen/spacingSmall"
             android:orientation="vertical" >
 
             <androidx.appcompat.widget.SwitchCompat
                 android:id="@+id/buttonWatchPlayGTSWhileMusic"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:minHeight="@dimen/minHeight"
                 android:text="@string/buttonWatchPlayGTSWhileMusic" />
         </LinearLayout>
 

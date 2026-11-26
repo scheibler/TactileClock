@@ -23,18 +23,22 @@
             <com.google.android.material.tabs.TabLayout
                 android:id="@+id/tabLayout"
                 android:layout_width="match_parent"
-                android:layout_height="wrap_content"
+                android:layout_height="@dimen/mainTabBarHeight"
                 android:layout_alignParentBottom="true"
-                TabLayout_tabIndicatorColor="@color/heading"
-                TabLayout_tabMode="fixed"
-                TabLayout_tabGravity="fill" />
+                app:tabIndicatorColor="@color/heading"
+                app:tabMode="fixed"
+                app:tabGravity="fill"
+                app:tabMaxWidth="0dp"
+                app:tabPaddingStart="0dp"
+                app:tabPaddingEnd="0dp"
+                app:tabTextAppearance="@style/TabText" />
 
             <androidx.viewpager2.widget.ViewPager2
                 android:id="@+id/pager"
                 android:layout_width="match_parent"
                 android:layout_height="match_parent"
-                android:layout_marginLeft="@dimen/activityMargin"
-                android:layout_marginRight="@dimen/activityMargin"
+                android:layout_marginLeft="@dimen/horizontalActivityMargin"
+                android:layout_marginRight="@dimen/horizontalActivityMargin"
                 android:layout_above="@id/tabLayout" />
         </RelativeLayout>
     </LinearLayout>
@@ -45,7 +49,7 @@
         android:layout_height="match_parent"
         android:layout_gravity="start"
         android:layout_marginTop="?attr/actionBarSize"
-        android:paddingTop="5dp"
+        android:paddingTop="@dimen/spacingSmall"
         app:menu="@menu/menu_navigation_drawer" />
 
 </androidx.drawerlayout.widget.DrawerLayout>

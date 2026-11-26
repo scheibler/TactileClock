@@ -22,7 +22,7 @@
     <string name="buttonEnableService">Power-Button Tastenkombination aktivieren</string>
     <string name="labelPowerButtonFragmentDescription">Um die aktuelle Uhrzeit zu vibrieren, muss das Display abgeschaltet sein und
         der Power-Button zweimal kurz hintereinander betätigt werden.</string>
-    <string name="labelPowerButtonClickInterval">Klickintervall:</string>
+    <string name="labelPowerButtonClickInterval">Klickintervall</string>
     <string name="buttonPowerButtonLowerSuccessBoundary">Von</string>
     <string name="buttonPowerButtonUpperSuccessBoundary">Bis</string>
     <string name="labelScreenOffOnHeading">Bildschirm versehentlich eingeschaltet</string>
@@ -38,7 +38,7 @@
     <string name="buttonStartWatch">Uhr starten</string>
     <string name="labelWatchFragmentDescription">Dauerhafte Vibration der aktuellen Uhrzeit</string>
     <string name="labelWatchVibrationOptions">Vibration</string>
-    <string name="buttonEnableVibration">Uhrzeit vibrieren</string>
+    <string name="buttonEnableVibration">Vibration aktivieren</string>
     <string name="buttonWatchInterval">Vibrationsintervall</string>
     <string name="buttonWatchOnlyVibrateMinutes">Nur Minuten vibrieren</string>
     <string name="buttonWatchStartAtNextFullHour">Start zur nächsten vollen Stunde</string>
@@ -70,17 +70,17 @@
     <string name="labelVibrationPatternDescription2">Eine kurze Vibration steht für die Ziffer 1 und eine lange Vibration für die Ziffer 5. Die Ziffer 2 wird somit
         durch zwei aufeinander folgende kurze Vibrationen, die 6 durch eine lange und eine kurze Vibration
         dargestellt usw.. Die 0 bildet mit zwei langen Vibrationen eine Ausnahme.</string>
-    <string name="labelTimeFormatExampleHeading">Beispiele:</string>
+    <string name="labelTimeFormatExampleHeading">Beispiele</string>
     <string name="labelTimeFormatExample1">• 00:00 =  -- &#160; --</string>
     <string name="labelTimeFormatExample2">• 01:18 =  . &#160; .  -...</string>
     <string name="labelTimeFormatExample3">• 02:51 =  .. &#160; -  .</string>
     <string name="labelTimeFormatExample4">• 10:11 =  .  -- &#160; .  .</string>
     <string name="labelTimeFormatExample5">• 19:06 =  .  -.... &#160; -.</string>
-    <string name="labelTimeFormatExplanationHeading">Erklärung:</string>
+    <string name="labelTimeFormatExplanationHeading">Erklärung</string>
     <string name="labelTimeFormatExplanation1">Die Uhrzeit wird Ziffer für Ziffer verarbeitet.</string>
     <string name="labelTimeFormatExplanation2">Der . steht für eine kurze und der - für eine lange Vibration.</string>
     <string name="labelTimeFormatExplanation3">Sowohl bei der Stunden-, als auch bei der Minutenangabe werden führende Nullen weggelassen.</string>
-    <string name="labelTimeFormatGapHeading">Pausen:</string>
+    <string name="labelTimeFormatGapHeading">Pausen</string>
     <string name="labelTimeFormatGapDescription">Um die Vibrationen unterscheiden zu können, existieren drei unterschiedlich lange Pausen:</string>
     <string name="labelTimeFormatGap1">• []:     Kurz für die Pause zwischen zwei Vibrationen</string>
     <string name="labelTimeFormatGap2">• [&#160;]:   Mittel für die Trennung zwischen den Ziffern im Stunden- und Minutenfeld</string>
@@ -116,10 +116,11 @@
 
     <!-- info activity -->
     <string name="infoActivityTitle">Info</string>
-    <string name="labelApplicationVersion">Version: </string>
-    <string name="labelContactHeading">Kontact:</string>
-    <string name="labelEmailAddress">Email: %1$s</string>
-    <string name="labelWebsite">Diese App ist freie Software. Der Quellcode kann auf &lt;a href="%1$s"&gt;GitHub&lt;/a&gt; eingesehen werden.</string>
+    <string name="labelApplicationVersion">Version</string>
+    <string name="labelContactHeading">Kontakt</string>
+    <string name="labelEmailAddress">E-Mail</string>
+    <string name="labelFreeSoftware">Diese App ist freie Software. Der Quellcode ist auf GitHub verfügbar.</string>
+    <string name="buttonSourceCode">Quellcode auf GitHub</string>
     <string name="labelPrivacyHeading">Datenschutz</string>
     <string name="labelPrivacy0">Die Android App Tactile Clock benötigt keine Internetverbindung.
         Sämtliche Einstellungen werden ausschließlich auf dem Gerät selbst gespeichert und mit niemandem geteilt.</string>

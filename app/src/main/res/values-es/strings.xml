@@ -22,7 +22,7 @@
     <string name="buttonEnableService">Activar atajo del botón de encendido</string>
     <string name="labelPowerButtonFragmentDescription">Para vibrar la hora actual, la pantalla debe
         estar apagada. Presiona el botón de encendido dos veces seguidas rápidamente.</string>
-    <string name="labelPowerButtonClickInterval">Intervalo de clic:</string>
+    <string name="labelPowerButtonClickInterval">Intervalo de clic</string>
     <string name="buttonPowerButtonLowerSuccessBoundary">Desde</string>
     <string name="buttonPowerButtonUpperSuccessBoundary">Hasta</string>
     <string name="labelScreenOffOnHeading">Pantalla encendida accidentalmente</string>
@@ -38,7 +38,7 @@
     <string name="buttonStartWatch">Iniciar reloj</string>
     <string name="labelWatchFragmentDescription">Vibración continua de la hora actual</string>
     <string name="labelWatchVibrationOptions">Vibración</string>
-    <string name="buttonEnableVibration">Vibrar la hora</string>
+    <string name="buttonEnableVibration">Activar vibración</string>
     <string name="buttonWatchInterval">Intervalo de vibración</string>
     <string name="buttonWatchOnlyVibrateMinutes">Vibrar solo los minutos</string>
     <string name="buttonWatchStartAtNextFullHour">Comenzar en la próxima hora en punto</string>
@@ -70,18 +70,18 @@
     <string name="labelVibrationPatternDescription2">Una vibración corta representa el dígito 1 y una vibración larga
         representa el dígito 5. De esta forma, el dígito 2 se representa mediante dos vibraciones cortas consecutivas, el 6 mediante
         una vibración larga y una corta, etc. El 0 se representa mediante dos vibraciones largas.</string>
-    <string name="labelTimeFormatExampleHeading">Ejemplos:</string>
+    <string name="labelTimeFormatExampleHeading">Ejemplos</string>
     <string name="labelTimeFormatExample1">• 00:00 =  -- &#160; --</string>
     <string name="labelTimeFormatExample2">• 01:18 =  . &#160; .  -...</string>
     <string name="labelTimeFormatExample3">• 02:51 =  .. &#160; -  .</string>
     <string name="labelTimeFormatExample4">• 10:11 =  .  -- &#160; .  .</string>
     <string name="labelTimeFormatExample5">• 19:06 =  .  -.... &#160; -.</string>
-    <string name="labelTimeFormatExplanationHeading">Explicación:</string>
+    <string name="labelTimeFormatExplanationHeading">Explicación</string>
     <string name="labelTimeFormatExplanation1">La hora se procesa dígito a dígito.</string>
     <string name="labelTimeFormatExplanation2">El . representa una vibración corta y el - una vibración larga.</string>
     <string name="labelTimeFormatExplanation3">Tanto en las horas como en los minutos se omiten los ceros
         iniciales.</string>
-    <string name="labelTimeFormatGapHeading">Pausas:</string>
+    <string name="labelTimeFormatGapHeading">Pausas</string>
     <string name="labelTimeFormatGapDescription">Existen tres pausas de diferente
         duración para poder distinguir las vibraciones:</string>
     <string name="labelTimeFormatGap1">• []:     Corta para la pausa entre dos vibraciones</string>
@@ -118,10 +118,11 @@
 
     <!-- info activity -->
     <string name="infoActivityTitle">Información</string>
-    <string name="labelApplicationVersion">Versión: </string>
-    <string name="labelContactHeading">Contacto:</string>
-    <string name="labelEmailAddress">Correo electrónico: %1$s</string>
-    <string name="labelWebsite">Esta aplicación es software libre. Puedes encontrar el código fuente en &lt;a href="%1$s"&gt;GitHub&lt;/a&gt;.</string>
+    <string name="labelApplicationVersion">Versión</string>
+    <string name="labelContactHeading">Contacto</string>
+    <string name="labelEmailAddress">Correo electrónico</string>
+    <string name="labelFreeSoftware">Esta aplicación es software libre. El código fuente está disponible en GitHub.</string>
+    <string name="buttonSourceCode">Código fuente en GitHub</string>
     <string name="labelPrivacyHeading">Privacidad</string>
     <string name="labelPrivacy0">La aplicación Reloj Táctil no requiere conexión a internet.\nTodos los ajustes se almacenan exclusivamente en el propio dispositivo y no se comparten con nadie.</string>
     <string name="labelPrivacy1">La aplicación es software libre y no contiene publicidad.</string>

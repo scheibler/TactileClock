@@ -10,21 +10,22 @@
     <ScrollView
         android:layout_width="match_parent"
         android:layout_height="match_parent"
-        android:layout_below="@id/toolbar">
+        android:layout_below="@id/toolbar"
+        android:layout_above="@+id/layoutTestVibration">
 
         <LinearLayout
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:layout_marginLeft="@dimen/activityMargin"
-            android:layout_marginRight="@dimen/activityMargin"
+            android:layout_marginLeft="@dimen/horizontalActivityMargin"
+            android:layout_marginRight="@dimen/horizontalActivityMargin"
             android:orientation="vertical">
 
-            <TextView
+            <de.eric_scheibler.tactileclock.ui.view.HeadingTextView
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:focusable="true"
                 android:text="@string/labelHourFormat"
-                android:theme="@style/HeadingTextView" />
+                style="@style/HeadingTextView" />
 
             <RadioGroup
                 android:id="@+id/radioHourFormat"
@@ -45,13 +46,12 @@
                     android:text="@string/button24Hours" />
             </RadioGroup>
 
-            <TextView
+            <de.eric_scheibler.tactileclock.ui.view.HeadingTextView
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:layout_marginTop="10dp"
                 android:focusable="true"
                 android:text="@string/labelTimeComponentOrder"
-                android:theme="@style/HeadingTextView" />
+                style="@style/HeadingTextView" />
 
             <RadioGroup
                 android:id="@+id/radioTimeComponentOrder"
@@ -76,16 +76,15 @@
                 android:id="@+id/switchRoundMinutes"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:layout_marginTop="10dp"
+                android:layout_marginTop="@dimen/spacingMedium"
                 android:text="@string/switchRoundMinutes" />
 
-            <TextView
+            <de.eric_scheibler.tactileclock.ui.view.HeadingTextView
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:layout_marginTop="10dp"
                 android:focusable="true"
                 android:text="@string/labelVibrationSettings"
-                android:theme="@style/HeadingTextView" />
+                style="@style/HeadingTextView" />
 
             <androidx.appcompat.widget.SwitchCompat
                 android:id="@+id/switchMaxStrengthVibrations"
@@ -97,7 +96,9 @@
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content">
 
-                <TableRow android:gravity="center_vertical">
+                <TableRow
+                    android:minHeight="@dimen/minHeight"
+                    android:gravity="center_vertical">
 
                     <TextView
                         android:labelFor="@+id/seekBarShort"
@@ -108,7 +109,7 @@
                     <SeekBar
                         android:id="@+id/seekBarShort"
                         android:layout_width="0dp"
-                        android:layout_height="wrap_content"
+                        android:layout_height="match_parent"
                         android:layout_weight="1"
                         android:min="4"
                         android:max="80"
@@ -122,7 +123,9 @@
                         android:minEms="3" />
                 </TableRow>
 
-                <TableRow android:gravity="center_vertical">
+                <TableRow
+                    android:minHeight="@dimen/minHeight"
+                    android:gravity="center_vertical">
 
                     <TextView
                         android:labelFor="@+id/seekBarLong"
@@ -133,7 +136,7 @@
                     <SeekBar
                         android:id="@+id/seekBarLong"
                         android:layout_width="0dp"
-                        android:layout_height="wrap_content"
+                        android:layout_height="match_parent"
                         android:layout_weight="1"
                         android:min="8"
                         android:max="160"
@@ -152,18 +155,20 @@
     </ScrollView>
 
     <LinearLayout
+        android:id="@id/layoutTestVibration"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:layout_alignParentBottom="true"
-        android:layout_margin="20dp"
+        android:layout_marginHorizontal="@dimen/horizontalActivityMargin"
+        android:layout_marginVertical="@dimen/spacingLarge"
         android:orientation="vertical" >
 
-        <TextView
+        <de.eric_scheibler.tactileclock.ui.view.HeadingTextView
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:focusable="true"
             android:text="@string/labelTestVibrationHeading"
-            android:theme="@style/HeadingTextView" />
+            style="@style/HeadingTextView" />
 
         <LinearLayout
             android:layout_width="match_parent"
@@ -181,7 +186,7 @@
                 android:id="@+id/buttonRefresh"
                 android:layout_width="50dp"
                 android:layout_height="50dp"
-                android:layout_marginHorizontal="20dp"
+                android:layout_marginHorizontal="@dimen/spacingLarge"
                 android:drawableLeft="@drawable/ic_refresh"
                 android:contentDescription="@string/buttonRefreshTestTime" />
 

@@ -12,32 +12,30 @@
             android:id="@+id/buttonEnableService"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:minHeight="@dimen/minHeight"
-            android:textSize="@dimen/textSizeHeading"
+            android:textSize="@dimen/largeTextSize"
             android:text="@string/buttonEnableService" />
 
         <TextView
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:focusable="true"
-            android:layout_marginTop="4dp"
+            android:layout_marginTop="@dimen/spacingSmall"
             android:text="@string/labelPowerButtonFragmentDescription" />
 
 
         <!-- click interval -->
 
-        <TextView
+        <de.eric_scheibler.tactileclock.ui.view.HeadingTextView
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:focusable="true"
-            android:layout_marginTop="20dp"
             android:text="@string/labelPowerButtonClickInterval"
-            android:theme="@style/HeadingTextView" />
+            style="@style/HeadingTextView" />
 
         <LinearLayout
             android:layout_width="match_parent"
             android:layout_height="match_parent"
-            android:layout_marginTop="4dp"
+            android:layout_marginTop="@dimen/spacingSmall"
             android:orientation="horizontal" >
 
             <Button
@@ -58,26 +56,25 @@
 
         <!-- what to do if screen was turned off-and-on instead of on-and-off -->
 
-        <TextView
+        <de.eric_scheibler.tactileclock.ui.view.HeadingTextView
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:focusable="true"
-            android:layout_marginTop="20dp"
             android:text="@string/labelScreenOffOnHeading"
-            android:theme="@style/HeadingTextView" />
+            style="@style/HeadingTextView" />
 
         <TextView
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:focusable="true"
-            android:layout_marginTop="4dp"
+            android:layout_marginTop="@dimen/spacingSmall"
             android:text="@string/labelScreenOffOnDescription" />
 
         <RadioGroup
             android:id="@+id/radioScreenOffOnAction"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:layout_marginTop="4dp"
+            android:layout_marginTop="@dimen/spacingSmall"
             android:orientation="vertical" >
 
             <RadioButton

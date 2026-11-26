@@ -22,7 +22,7 @@
     <string name="buttonEnableService">Enable power button shortcut</string>
     <string name="labelPowerButtonFragmentDescription">To vibrate the current time, the display must be off.
         Then press the power button twice in quick succession.</string>
-    <string name="labelPowerButtonClickInterval">Click interval:</string>
+    <string name="labelPowerButtonClickInterval">Click interval</string>
     <string name="buttonPowerButtonLowerSuccessBoundary">From</string>
     <string name="buttonPowerButtonUpperSuccessBoundary">To</string>
     <string name="labelScreenOffOnHeading">Screen turned on accidentally</string>
@@ -38,7 +38,7 @@
     <string name="buttonStartWatch">Start clock</string>
     <string name="labelWatchFragmentDescription">Continuous vibration of the current time</string>
     <string name="labelWatchVibrationOptions">Vibration</string>
-    <string name="buttonEnableVibration">Vibrate time</string>
+    <string name="buttonEnableVibration">Enable vibration</string>
     <string name="buttonWatchInterval">Vibration interval</string>
     <string name="buttonWatchOnlyVibrateMinutes">Vibrate minutes only</string>
     <string name="buttonWatchStartAtNextFullHour">Start at next full hour</string>
@@ -68,17 +68,17 @@
     <string name="labelVibrationPatternDescription2">A short vibration stands for the digit 1 and a long one for the digit 5. The 2
         is represented by two consecutive short vibrations, the 6 by a long and a short one and so
         on. The 0 constitutes an exception with two long vibrations.</string>
-    <string name="labelTimeFormatExampleHeading">Examples:</string>
+    <string name="labelTimeFormatExampleHeading">Examples</string>
     <string name="labelTimeFormatExample1">• 00:00 =  -- &#160; --</string>
     <string name="labelTimeFormatExample2">• 01:18 =  . &#160; .  -...</string>
     <string name="labelTimeFormatExample3">• 02:51 =  .. &#160; -  .</string>
     <string name="labelTimeFormatExample4">• 10:11 =  .  -- &#160; .  .</string>
     <string name="labelTimeFormatExample5">• 19:06 =  .  -.... &#160; -.</string>
-    <string name="labelTimeFormatExplanationHeading">Explanation:</string>
+    <string name="labelTimeFormatExplanationHeading">Explanation</string>
     <string name="labelTimeFormatExplanation1">The time is processed digit by digit.</string>
     <string name="labelTimeFormatExplanation2">The . stands for a short and the - for a long vibration.</string>
     <string name="labelTimeFormatExplanation3">Leading zeros in the hour and minute fields are omitted.</string>
-    <string name="labelTimeFormatGapHeading">Gaps:</string>
+    <string name="labelTimeFormatGapHeading">Gaps</string>
     <string name="labelTimeFormatGapDescription">To simplify the recognition of the vibration pattern,
         there exist three kind of gaps with different durations:</string>
     <string name="labelTimeFormatGap1">• []:     A short gap between vibrations in the same digit</string>
@@ -116,10 +116,11 @@
 
     <!-- info activity -->
     <string name="infoActivityTitle">Info</string>
-    <string name="labelApplicationVersion">Version: </string>
-    <string name="labelContactHeading">Contact:</string>
-    <string name="labelEmailAddress">Email: %1$s</string>
-    <string name="labelWebsite">This app is free software. You may find the source code on &lt;a href="%1$s"&gt;GitHub&lt;/a&gt;.</string>
+    <string name="labelApplicationVersion">Version</string>
+    <string name="labelContactHeading">Contact</string>
+    <string name="labelEmailAddress">Email</string>
+    <string name="labelFreeSoftware">This app is free software. The source code is available on GitHub.</string>
+    <string name="buttonSourceCode">Source code on GitHub</string>
     <string name="labelPrivacyHeading">Privacy</string>
     <string name="labelPrivacy0">The Android App Tactile Clock does not require an internet
         connection. All settings are stored exclusively on the device itself and are not shared with anyone.</string>

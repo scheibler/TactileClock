@@ -22,7 +22,7 @@
     <string name="buttonEnableService">Увімкнути активацію клавішею живлення</string>
     <string name="labelPowerButtonFragmentDescription">Для активації вібросигналу поточного часу вимкніть екран вашого пристрою.
         А потім швидко двічі натисніть клавішу живлення.</string>
-    <string name="labelPowerButtonClickInterval">Інтервал натискання:</string>
+    <string name="labelPowerButtonClickInterval">Інтервал натискання</string>
     <string name="buttonPowerButtonLowerSuccessBoundary">Від</string>
     <string name="buttonPowerButtonUpperSuccessBoundary">До</string>
     <string name="labelScreenOffOnHeading">Випадкове увімкнення екрана</string>
@@ -38,7 +38,7 @@
     <string name="buttonStartWatch">Увімкнути годинник</string>
     <string name="labelWatchFragmentDescription">Періодичні вібросигнали поточного часу</string>
     <string name="labelWatchVibrationOptions">Вібросигнали</string>
-    <string name="buttonEnableVibration">Увімкнути вібросигнали поточного часу</string>
+    <string name="buttonEnableVibration">Увімкнути вібрацію</string>
     <string name="buttonWatchInterval">Інтервал вібросигналів</string>
     <string name="buttonWatchOnlyVibrateMinutes">Повідомляти тільки хвилини</string>
     <string name="buttonWatchStartAtNextFullHour">Розпочати з наступної повної години</string>
@@ -68,17 +68,17 @@
     <string name="labelVibrationPatternDescription2">Коротка вібрація відповідає цифрі 1, а довга — цифрі 5. Два
         представляється двома послідовними короткими вібраціями, 6 — послідовністю однієї довгої та однієї короткої вібрацій і так
         далі. 0 є виключенням з цього правила і представляється двома довгими вібраціями.</string>
-    <string name="labelTimeFormatExampleHeading">Приклади:</string>
+    <string name="labelTimeFormatExampleHeading">Приклади</string>
     <string name="labelTimeFormatExample1">• 00:00 =  -- &#160; --</string>
     <string name="labelTimeFormatExample2">• 01:18 =  . &#160; .  -...</string>
     <string name="labelTimeFormatExample3">• 02:51 =  .. &#160; -  .</string>
     <string name="labelTimeFormatExample4">• 10:11 =  .  -- &#160; .  .</string>
     <string name="labelTimeFormatExample5">• 19:06 =  .  -.... &#160; -.</string>
-    <string name="labelTimeFormatExplanationHeading">Пояснення:</string>
+    <string name="labelTimeFormatExplanationHeading">Пояснення</string>
     <string name="labelTimeFormatExplanation1">Значення поточного часу обробляється цифра за цифрою.</string>
     <string name="labelTimeFormatExplanation2">Крапка у прикладах означає коротку, а тире — довгу вібрацію.</string>
     <string name="labelTimeFormatExplanation3">Початкові нулі у значеннях годин та хвилин пропускаються.</string>
-    <string name="labelTimeFormatGapHeading">Паузи:</string>
+    <string name="labelTimeFormatGapHeading">Паузи</string>
     <string name="labelTimeFormatGapDescription">Для спрощення розпізнавання вібросигналів
         передбачено три види пауз різної тривалості:</string>
     <string name="labelTimeFormatGap1">• []:     коротка пауза між вібраціями у одній цифрі</string>
@@ -116,10 +116,11 @@
 
     <!-- info activity -->
     <string name="infoActivityTitle">Інформація</string>
-    <string name="labelApplicationVersion">Версія: </string>
-    <string name="labelContactHeading">Контактна інформація:</string>
-    <string name="labelEmailAddress">Електронна пошта: %1$s</string>
-    <string name="labelWebsite">Ця програма безоплатна. Ви можете знайти початковий код на &lt;a href="%1$s"&gt;GitHub&lt;/a&gt;.</string>
+    <string name="labelApplicationVersion">Версія</string>
+    <string name="labelContactHeading">Контактна інформація</string>
+    <string name="labelEmailAddress">Електронна пошта</string>
+    <string name="labelFreeSoftware">Ця програма є вільним програмним забезпеченням. Початковий код доступний на GitHub.</string>
+    <string name="buttonSourceCode">Початковий код на GitHub</string>
     <string name="labelPrivacyHeading">Конфіденційність</string>
     <string name="labelPrivacy0">Програма для Android Тактильний годинник не потребує доступу до мережі
         Всі параметри зберігаються виключно на пристрої та нікому не передаються.</string>

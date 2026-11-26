@@ -18,34 +18,33 @@
         <LinearLayout
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:layout_marginLeft="@dimen/activityMargin"
-            android:layout_marginRight="@dimen/activityMargin"
+            android:layout_marginLeft="@dimen/horizontalActivityMargin"
+            android:layout_marginRight="@dimen/horizontalActivityMargin"
             android:orientation="vertical" >
 
-            <TextView
+            <de.eric_scheibler.tactileclock.ui.view.HeadingTextView
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:layout_marginTop="10dp"
                 android:focusable="true"
-                android:text="@string/app_name" />
+                android:text="@string/app_name"
+                style="@style/HeadingTextView" />
 
             <TextView
                 android:id="@+id/labelApplicationVersion"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:layout_marginTop="5dp"
+                android:layout_marginTop="@dimen/spacingSmall"
                 android:focusable="true"
                 android:text="@string/labelApplicationVersion" />
 
             <!-- contact -->
 
-            <TextView
+            <de.eric_scheibler.tactileclock.ui.view.HeadingTextView
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:layout_marginTop="10dp"
                 android:focusable="true"
                 android:text="@string/labelContactHeading"
-                android:theme="@style/HeadingTextView" />
+                style="@style/HeadingTextView" />
 
             <TextView
                 android:id="@+id/labelEmailAddress"
@@ -57,25 +56,29 @@
             <!-- website -->
 
             <TextView
-                android:id="@+id/labelWebsite"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:layout_marginTop="10dp"
-                android:focusable="true" />
+                android:layout_marginTop="@dimen/spacingMedium"
+                android:focusable="true"
+                android:text="@string/labelFreeSoftware" />
+
+            <Button
+                android:id="@+id/buttonSourceCode"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:minHeight="@dimen/minHeight"
+                android:layout_marginTop="@dimen/spacingSmall"
+                android:text="@string/buttonSourceCode" />
 
 
             <!-- privacy -->
 
-            <TextView
+            <de.eric_scheibler.tactileclock.ui.view.HeadingTextView
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:layout_marginTop="10dp"
                 android:focusable="true"
                 android:text="@string/labelPrivacyHeading"
-                android:textStyle="bold"
-                android:textColor="@color/heading"
-                android:accessibilityHeading="true"
-                tools:ignore="UnusedAttribute" />
+                style="@style/HeadingTextView" />
 
             <TextView
                 android:layout_width="match_parent"
