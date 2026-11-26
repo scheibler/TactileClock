@@ -29,8 +29,8 @@ android {
         targetSdkVersion 37
         resConfigs "en", "de", "es", "uk"
         multiDexEnabled true
-        versionCode 17
-        versionName '2.6.2'
+        versionCode 18
+        versionName '2.6.3'
         // project website
         buildConfigField 'String', 'CONTACT_EMAIL_ADDRESS', '"tactile-clock@eric-scheibler.de"'
         buildConfigField 'String', 'PROJECT_WEBSITE', '"https://github.com/scheibler/TactileClock"'
@@ -52,7 +52,9 @@ android {
     buildTypes {
         release {
             signingConfig signingConfigs.release
-            minifyEnabled false
+            optimization {
+                enable = true
+            }
         }
     }
 
@@ -82,17 +84,17 @@ android {
 
 dependencies {
     // android x
-    implementation 'androidx.appcompat:appcompat:1.7.1'
-    implementation 'androidx.core:core:1.19.0'
+    implementation 'androidx.appcompat:appcompat:1.8.0'
+    implementation 'androidx.core:core:1.19.1'
     implementation 'androidx.drawerlayout:drawerlayout:1.2.0'
-    implementation 'androidx.fragment:fragment:1.8.9'
+    implementation 'androidx.fragment:fragment:1.9.1'
     implementation 'androidx.localbroadcastmanager:localbroadcastmanager:1.1.0'
 
     // material design
     implementation 'com.google.android.material:material:1.14.0'
 
     // google helpers
-    implementation 'com.google.guava:guava:33.6.0-android'
+    implementation 'com.google.guava:guava:33.7.1-android'
     implementation 'com.google.code.gson:gson:2.14.0'
 
     // logging

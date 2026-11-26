@@ -1,0 +1,1 @@
+-keep enum de.eric_scheibler.tactileclock.** { *; }
