@@ -30,8 +30,7 @@
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:focusable="true"
-            android:text="@string/labelWatchVibrationOptions"
-            style="@style/HeadingTextView" />
+            android:text="@string/labelWatchVibrationOptions" />
 
         <androidx.appcompat.widget.SwitchCompat
             android:id="@+id/switchEnableVibration"
@@ -81,8 +80,7 @@
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:focusable="true"
-            android:text="@string/labelWatchSoundOptions"
-            style="@style/HeadingTextView" />
+            android:text="@string/labelWatchSoundOptions" />
 
         <androidx.appcompat.widget.SwitchCompat
             android:id="@+id/buttonPlayGTS"

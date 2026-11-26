@@ -27,8 +27,7 @@
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:focusable="true"
-            android:text="@string/labelHowItWorksHeading"
-            style="@style/HeadingTextView" />
+            android:text="@string/labelHowItWorksHeading" />
 
         <TextView
             android:layout_width="match_parent"
@@ -58,8 +57,7 @@
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:focusable="true"
-            android:text="@string/labelTimeFormatExampleHeading"
-            style="@style/HeadingTextView" />
+            android:text="@string/labelTimeFormatExampleHeading" />
 
         <TextView
             android:layout_width="match_parent"
@@ -104,8 +102,7 @@
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:focusable="true"
-            android:text="@string/labelTimeFormatExplanationHeading"
-            style="@style/HeadingTextView" />
+            android:text="@string/labelTimeFormatExplanationHeading" />
 
         <TextView
             android:layout_width="match_parent"
@@ -136,8 +133,7 @@
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:focusable="true"
-            android:text="@string/labelTimeFormatGapHeading"
-            style="@style/HeadingTextView" />
+            android:text="@string/labelTimeFormatGapHeading" />
 
         <TextView
             android:layout_width="match_parent"
@@ -174,8 +170,7 @@
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:focusable="true"
-            android:text="@string/labelAdditionalFeaturesHeading"
-            style="@style/HeadingTextView" />
+            android:text="@string/labelAdditionalFeaturesHeading" />
 
         <TextView
             android:layout_width="match_parent"

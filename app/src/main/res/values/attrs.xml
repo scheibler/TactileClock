@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- default style of the view class ui.view.HeadingTextView, set in the app theme -->
+    <attr name="headingTextViewStyle" format="reference" />
+
+</resources>

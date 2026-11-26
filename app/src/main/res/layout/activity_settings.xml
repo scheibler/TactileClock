@@ -24,8 +24,7 @@
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:focusable="true"
-                android:text="@string/labelHourFormat"
-                style="@style/HeadingTextView" />
+                android:text="@string/labelHourFormat" />
 
             <RadioGroup
                 android:id="@+id/radioHourFormat"
@@ -50,8 +49,7 @@
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:focusable="true"
-                android:text="@string/labelTimeComponentOrder"
-                style="@style/HeadingTextView" />
+                android:text="@string/labelTimeComponentOrder" />
 
             <RadioGroup
                 android:id="@+id/radioTimeComponentOrder"
@@ -83,8 +81,7 @@
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:focusable="true"
-                android:text="@string/labelVibrationSettings"
-                style="@style/HeadingTextView" />
+                android:text="@string/labelVibrationSettings" />
 
             <androidx.appcompat.widget.SwitchCompat
                 android:id="@+id/switchMaxStrengthVibrations"
@@ -167,8 +164,7 @@
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:focusable="true"
-            android:text="@string/labelTestVibrationHeading"
-            style="@style/HeadingTextView" />
+            android:text="@string/labelTestVibrationHeading" />
 
         <LinearLayout
             android:layout_width="match_parent"

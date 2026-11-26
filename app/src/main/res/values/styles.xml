@@ -13,6 +13,8 @@
         <item name="switchStyle">@style/SwitchWithMinHeight</item>
         <item name="radioButtonStyle">@style/RadioButtonWithMinHeight</item>
         <item name="android:radioButtonStyle">@style/RadioButtonWithMinHeight</item>
+        <!-- default style of the view class ui.view.HeadingTextView -->
+        <item name="headingTextViewStyle">@style/HeadingTextView</item>
     </style>
 
     <style name="SwitchWithMinHeight" parent="Widget.AppCompat.CompoundButton.Switch">
@@ -34,7 +36,7 @@
         <item name="android:textSize">@dimen/normalTextSize</item>
     </style>
 
-    <!-- look of headings; use with the view class ui.view.HeadingTextView -->
+    <!-- look of headings; applied to the view class ui.view.HeadingTextView via the theme -->
     <!-- minHeight with bottom gravity: the free space above marks the new section -->
     <style name="HeadingTextView" parent="Widget.AppCompat.TextView">
         <item name="android:textSize">@dimen/largeTextSize</item>
