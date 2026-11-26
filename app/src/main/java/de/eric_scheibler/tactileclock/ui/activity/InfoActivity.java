@@ -15,7 +15,6 @@ import androidx.appcompat.widget.Toolbar;
 
 import de.eric_scheibler.tactileclock.BuildConfig;
 import de.eric_scheibler.tactileclock.R;
-import de.eric_scheibler.tactileclock.ui.activity.AbstractActivity;
 
 
 public class InfoActivity extends AbstractActivity {

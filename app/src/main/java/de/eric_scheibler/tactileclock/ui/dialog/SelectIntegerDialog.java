@@ -24,7 +24,6 @@ import androidx.fragment.app.DialogFragment;
 
 import de.eric_scheibler.tactileclock.R;
 import android.view.inputmethod.InputMethodManager;
-import android.view.WindowManager;
 
 
 public class SelectIntegerDialog extends DialogFragment {

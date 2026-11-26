@@ -1,7 +1,5 @@
 package de.eric_scheibler.tactileclock.ui.dialog;
 
-import de.eric_scheibler.tactileclock.utils.Helper;
-import timber.log.Timber;
 import java.util.Calendar;
 import android.app.AlertDialog;
 import android.app.Dialog;

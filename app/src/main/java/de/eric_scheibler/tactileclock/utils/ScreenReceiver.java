@@ -6,7 +6,6 @@ import android.content.Intent;
 
 import androidx.core.content.ContextCompat;
 import timber.log.Timber;
-import android.app.AlarmManager;
 
 
 public class ScreenReceiver extends BroadcastReceiver {

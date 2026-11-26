@@ -24,7 +24,6 @@ import androidx.fragment.app.FragmentActivity;
 
 
 import de.eric_scheibler.tactileclock.R;
-import de.eric_scheibler.tactileclock.ui.activity.AbstractActivity;
 import de.eric_scheibler.tactileclock.ui.dialog.HelpDialog;
 import de.eric_scheibler.tactileclock.ui.fragment.PowerButtonFragment;
 import de.eric_scheibler.tactileclock.ui.fragment.WatchFragment;

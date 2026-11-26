@@ -1,7 +1,6 @@
 package de.eric_scheibler.tactileclock.ui.activity;
 
 import android.annotation.SuppressLint;
-import android.content.Context;
 import android.content.Intent;
 import de.eric_scheibler.tactileclock.utils.TactileClockService;
 import de.eric_scheibler.tactileclock.R;
@@ -11,7 +10,6 @@ import android.view.View;
 import androidx.core.view.ViewCompat;
 import androidx.core.view.ViewGroupCompat;
 import androidx.core.view.WindowInsetsCompat;
-import androidx.core.view.WindowCompat;
 import timber.log.Timber;
 import android.os.Bundle;
 
@@ -20,16 +18,12 @@ import androidx.appcompat.app.AppCompatActivity;
 import de.eric_scheibler.tactileclock.ui.dialog.HelpDialog;
 import de.eric_scheibler.tactileclock.utils.SettingsManager;
 import androidx.activity.result.ActivityResultLauncher;
-import android.os.Build;
 import android.Manifest;
-import de.eric_scheibler.tactileclock.utils.ApplicationInstance;
-import android.content.pm.PackageManager;
 import androidx.activity.result.contract.ActivityResultContracts;
 import androidx.core.content.ContextCompat;
 import androidx.fragment.app.FragmentResultListener;
 import androidx.annotation.NonNull;
 import androidx.core.graphics.Insets;
-import androidx.core.view.WindowInsetsControllerCompat;
 import androidx.activity.EdgeToEdge;
 
 
