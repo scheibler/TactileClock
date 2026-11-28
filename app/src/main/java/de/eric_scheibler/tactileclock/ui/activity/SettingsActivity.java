@@ -2,6 +2,7 @@ package de.eric_scheibler.tactileclock.ui.activity;
 
 import android.app.TimePickerDialog;
 import android.content.Intent;
+import android.os.Build;
 import android.os.Bundle;
 import android.view.View;
 import android.widget.Button;
@@ -111,6 +112,9 @@ public class SettingsActivity extends AbstractActivity implements TimePickerDial
             private boolean seekBarChangeInProgress = false;
 
             @Override public void onProgressChanged(SeekBar seekBar, int progress, boolean fromUser) {
+                if (clampToMinimum(seekBar, progress, R.integer.seekBarShortVibrationMin)) {
+                    return;
+                }
                 settingsManagerInstance.setShortVibration(progress * 5);
 
                 if (fromUser && ! seekBarChangeInProgress) {
@@ -153,6 +157,9 @@ public class SettingsActivity extends AbstractActivity implements TimePickerDial
             private boolean seekBarChangeInProgress = false;
 
             @Override public void onProgressChanged(SeekBar seekBar, int progress, boolean fromUser) {
+                if (clampToMinimum(seekBar, progress, R.integer.seekBarLongVibrationMin)) {
+                    return;
+                }
                 settingsManagerInstance.setLongVibration(progress * 5);
 
                 if (fromUser && ! seekBarChangeInProgress) {
@@ -237,6 +244,22 @@ public class SettingsActivity extends AbstractActivity implements TimePickerDial
         testHour = hourOfDay;
         testMinute = minute;
         updateUI();
+    }
+
+    /**
+     * android:min of the SeekBar is only supported since Android 8 (API 26).
+     * On older versions the progress is set back to the minimum.
+     * Returns true, if the progress was below the minimum and has been reset.
+     */
+    private boolean clampToMinimum(SeekBar seekBar, int progress, int minResId) {
+        if (Build.VERSION.SDK_INT < Build.VERSION_CODES.O) {
+            int min = getResources().getInteger(minResId);
+            if (progress < min) {
+                seekBar.setProgress(min);
+                return true;
+            }
+        }
+        return false;
     }
 
     private void updateUI() {

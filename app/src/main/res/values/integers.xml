@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- vibration duration seek bars, values in steps of 5 ms -->
+    <integer name="seekBarShortVibrationMin">4</integer>
+    <integer name="seekBarLongVibrationMin">8</integer>
+</resources>
