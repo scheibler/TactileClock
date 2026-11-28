@@ -193,12 +193,14 @@ public class WatchFragment extends Fragment implements IntegerSelector {
             }
         });
 
-        // Semi transparent elements when watch is disabled
+        // options are disabled while the watch runs
+        // setEnabled: TalkBack announces "disabled"
+        // alpha: the theme text color is fixed and does not turn grey for disabled views
         float alpha = settingsManagerInstance.isWatchEnabled() ? 0.4f : 1f;
 
         // Vibration
         buttonEnableVibration.setChecked(settingsManagerInstance.getWatchEnableVibration());
-        buttonEnableVibration.setClickable(! settingsManagerInstance.isWatchEnabled());
+        buttonEnableVibration.setEnabled(! settingsManagerInstance.isWatchEnabled());
         buttonEnableVibration.setAlpha(alpha);
 
         containerVibrationOptions.setVisibility(buttonEnableVibration.isChecked() ? View.VISIBLE : View.GONE);
@@ -212,30 +214,30 @@ public class WatchFragment extends Fragment implements IntegerSelector {
                         settingsManagerInstance.getWatchVibrationIntervalInMinutes(),
                         settingsManagerInstance.getWatchVibrationIntervalInMinutes()))
                 );
-        buttonWatchInterval.setClickable(! settingsManagerInstance.isWatchEnabled());
+        buttonWatchInterval.setEnabled(! settingsManagerInstance.isWatchEnabled());
         buttonWatchInterval.setAlpha(alpha);
 
         buttonWatchOnlyVibrateMinutes.setChecked(settingsManagerInstance.getWatchOnlyVibrateMinutes());
-        buttonWatchOnlyVibrateMinutes.setClickable(! settingsManagerInstance.isWatchEnabled());
+        buttonWatchOnlyVibrateMinutes.setEnabled(! settingsManagerInstance.isWatchEnabled());
         buttonWatchOnlyVibrateMinutes.setAlpha(alpha);
 
         buttonWatchStartAtNextFullHour.setChecked(settingsManagerInstance.getWatchStartAtNextFullHour());
-        buttonWatchStartAtNextFullHour.setClickable(! settingsManagerInstance.isWatchEnabled());
+        buttonWatchStartAtNextFullHour.setEnabled(! settingsManagerInstance.isWatchEnabled());
         buttonWatchStartAtNextFullHour.setAlpha(alpha);
 
         buttonWatchAnnouncementVibration.setChecked(settingsManagerInstance.getWatchAnnouncementVibration());
-        buttonWatchAnnouncementVibration.setClickable(! settingsManagerInstance.isWatchEnabled());
+        buttonWatchAnnouncementVibration.setEnabled(! settingsManagerInstance.isWatchEnabled());
         buttonWatchAnnouncementVibration.setAlpha(alpha);
 
         // GTS
         buttonPlayGTS.setChecked(settingsManagerInstance.getPlayGTS());
-        buttonPlayGTS.setClickable(! settingsManagerInstance.isWatchEnabled());
+        buttonPlayGTS.setEnabled(! settingsManagerInstance.isWatchEnabled());
         buttonPlayGTS.setAlpha(alpha);
 
         containerGTSOptions.setVisibility(buttonPlayGTS.isChecked() ? View.VISIBLE : View.GONE);
 
         buttonWatchPlayGTSWhileMusic.setChecked(settingsManagerInstance.getPlayGTSWhileMusic());
-        buttonWatchPlayGTSWhileMusic.setClickable(! settingsManagerInstance.isWatchEnabled());
+        buttonWatchPlayGTSWhileMusic.setEnabled(! settingsManagerInstance.isWatchEnabled());
         buttonWatchPlayGTSWhileMusic.setAlpha(alpha);
     }
 

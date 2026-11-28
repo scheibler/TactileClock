@@ -54,7 +54,7 @@ public class ShortcutActivity extends AppCompatActivity {
 
     private BroadcastReceiver mMessageReceiver = new BroadcastReceiver() {
         @Override public void onReceive(Context context, Intent intent) {
-            if (intent.getAction().equals(TactileClockService.VIBRATION_FINISHED)) {
+            if (TactileClockService.VIBRATION_FINISHED.equals(intent.getAction())) {
                 finishAndRemoveTask();
             }
         }

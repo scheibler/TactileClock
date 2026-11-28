@@ -13,15 +13,17 @@ public class ScreenReceiver extends BroadcastReceiver {
     @Override public void onReceive(Context context, Intent intent) {
         Timber.d("onReceive: action = %1$s", intent.getAction());
 
-        if (intent.getAction().equals(Intent.ACTION_BOOT_COMPLETED)) {
+        // the receiver is exported, so the intent may come from other apps and have no action
+        String action = intent.getAction();
+        if (Intent.ACTION_BOOT_COMPLETED.equals(action)) {
             Intent updateNotificationIntent = new Intent(context, TactileClockService.class);
             updateNotificationIntent.setAction(TactileClockService.ACTION_UPDATE_NOTIFICATION);
             ContextCompat.startForegroundService(context, updateNotificationIntent);
 
-        } else if (intent.getAction().equals(Intent.ACTION_SCREEN_ON)
-                || intent.getAction().equals(Intent.ACTION_SCREEN_OFF)) {
+        } else if (Intent.ACTION_SCREEN_ON.equals(action)
+                || Intent.ACTION_SCREEN_OFF.equals(action)) {
             Intent screenOnOffIntent = new Intent(context, TactileClockService.class);
-            screenOnOffIntent.setAction(intent.getAction());
+            screenOnOffIntent.setAction(action);
             ContextCompat.startForegroundService(context, screenOnOffIntent);
         }
     }

@@ -8,7 +8,7 @@
     <uses-permission android:name="android.permission.VIBRATE" />
     <!-- service -->
     <uses-permission android:name="android.permission.POST_NOTIFICATIONS"/>
-    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" android:minSdkVersion="28" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
     <uses-permission android:name="android.permission.FOREGROUND_SERVICE_SPECIAL_USE" />
     <!-- alarms -->
     <uses-permission android:name="android.permission.SCHEDULE_EXACT_ALARM" android:maxSdkVersion="32" />
@@ -61,7 +61,7 @@
             android:exported="false" >
             <property
                 android:name="android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE"
-                android:value="The service permanently listens for screen on/off intents to detect a power button double click).
+                android:value="The service permanently listens for screen on/off intents to detect a power button double click.
                         If a double click is detected the service vibrates the current time.
                         It is intended as an accessibility feature for blind people to determine the current time in loud surroundings without screen interaction." />
         </service>

@@ -6,6 +6,7 @@ import android.os.Build;
 import android.os.Bundle;
 import android.view.View;
 import android.widget.Button;
+import android.widget.ImageButton;
 import android.widget.RadioGroup.OnCheckedChangeListener;
 import android.widget.RadioGroup;
 import android.widget.SeekBar;
@@ -34,7 +35,8 @@ public class SettingsActivity extends AbstractActivity implements TimePickerDial
     private RadioGroup radioHourFormat, radioTimeComponentOrder;
     private SeekBar seekBarShort, seekBarLong; // Step of 5
     private TextView textViewShortValue, textViewLongValue, textClock;
-    private Button buttonRefresh, buttonTest;
+    private Button buttonTest;
+    private ImageButton buttonRefresh;
 
     private Integer testHour, testMinute;
     private Handler handler;
@@ -212,7 +214,7 @@ public class SettingsActivity extends AbstractActivity implements TimePickerDial
             }
         });
 
-        buttonRefresh = (Button) findViewById(R.id.buttonRefresh);
+        buttonRefresh = (ImageButton) findViewById(R.id.buttonRefresh);
         buttonRefresh.setOnClickListener(new View.OnClickListener() {
             public void onClick(View view) {
                 // Set the time to the current time
