@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<resources>
+<resources xmlns:tools="http://schemas.android.com/tools">
 
     <!--
          main activity and fragments
@@ -69,11 +69,11 @@
         is represented by two consecutive short vibrations, the 6 by a long and a short one and so
         on. The 0 constitutes an exception with two long vibrations.</string>
     <string name="labelTimeFormatExampleHeading">Examples</string>
-    <string name="labelTimeFormatExample1">• 00:00 =  -- &#160; --</string>
-    <string name="labelTimeFormatExample2">• 01:18 =  . &#160; .  -...</string>
-    <string name="labelTimeFormatExample3">• 02:51 =  .. &#160; -  .</string>
-    <string name="labelTimeFormatExample4">• 10:11 =  .  -- &#160; .  .</string>
-    <string name="labelTimeFormatExample5">• 19:06 =  .  -.... &#160; -.</string>
+    <string name="labelTimeFormatExample1" translatable="false" tools:ignore="TypographyDashes">• 00:00 =  -- &#160; --</string>
+    <string name="labelTimeFormatExample2" translatable="false" tools:ignore="TypographyEllipsis">• 01:18 =  . &#160; .  -...</string>
+    <string name="labelTimeFormatExample3" translatable="false">• 02:51 =  .. &#160; -  .</string>
+    <string name="labelTimeFormatExample4" translatable="false" tools:ignore="TypographyDashes">• 10:11 =  .  -- &#160; .  .</string>
+    <string name="labelTimeFormatExample5" translatable="false">• 19:06 =  .  -.... &#160; -.</string>
     <string name="labelTimeFormatExplanationHeading">Explanation</string>
     <string name="labelTimeFormatExplanation1">The time is processed digit by digit.</string>
     <string name="labelTimeFormatExplanation2">The . stands for a short and the - for a long vibration.</string>
@@ -109,6 +109,7 @@
     <string name="labelShortCD">Short vibration</string>
     <string name="labelLong">Long</string>
     <string name="labelLongCD">Long vibration</string>
+    <string name="labelVibrationDurationMs">%1$d ms</string>
     <string name="sliderVibrationDurationCD">Vibration duration</string>
     <string name="labelTestVibrationHeading">Test time vibration</string>
     <string name="buttonRefreshTestTime">Refresh time</string>

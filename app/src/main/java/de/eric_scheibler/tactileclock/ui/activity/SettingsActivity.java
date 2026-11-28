@@ -243,8 +243,12 @@ public class SettingsActivity extends AbstractActivity implements TimePickerDial
         boolean is12HourFormat = settingsManagerInstance.getHourFormat() == HourFormat.TWELVE_HOURS;
         boolean isMinutesFirst = settingsManagerInstance.getTimeComponentOrder() == TimeComponentOrder.MINUTES_HOURS;
 
-        textViewShortValue.setText(settingsManagerInstance.getShortVibration() + " ms");
-        textViewLongValue.setText(settingsManagerInstance.getLongVibration() + " ms");
+        textViewShortValue.setText(
+                getResources().getString(
+                    R.string.labelVibrationDurationMs, settingsManagerInstance.getShortVibration()));
+        textViewLongValue.setText(
+                getResources().getString(
+                    R.string.labelVibrationDurationMs, settingsManagerInstance.getLongVibration()));
 
         // Update textClock
         // - Round minutes
