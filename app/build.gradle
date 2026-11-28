@@ -21,16 +21,14 @@ if (keystoreProperties.isEmpty()) {
 }
 
 android {
-    compileSdkVersion 37
-    namespace "de.eric_scheibler.tactileclock"
+    compileSdk = 37
+    namespace = "de.eric_scheibler.tactileclock"
 
     defaultConfig {
-        minSdkVersion 23
-        targetSdkVersion 37
-        resConfigs "en", "de", "es", "uk"
-        multiDexEnabled true
-        versionCode 18
-        versionName '2.6.3'
+        minSdk = 23
+        targetSdk = 37
+        versionCode = 18
+        versionName = '2.6.3'
         // project website
         buildConfigField 'String', 'CONTACT_EMAIL_ADDRESS', '"tactile-clock@eric-scheibler.de"'
         buildConfigField 'String', 'PROJECT_WEBSITE', '"https://github.com/scheibler/TactileClock"'
@@ -38,20 +36,24 @@ android {
 
     signingConfigs {
         release {
-            storeFile file(keystoreProperties['storeFile'])
-            storePassword keystoreProperties['storePassword']
-            keyAlias keystoreProperties['keyAlias']
-            keyPassword keystoreProperties['keyPassword']
+            storeFile = file(keystoreProperties['storeFile'])
+            storePassword = keystoreProperties['storePassword']
+            keyAlias = keystoreProperties['keyAlias']
+            keyPassword = keystoreProperties['keyPassword']
         }
     }
 
+    androidResources {
+        localeFilters += ["en", "de", "es", "uk"]
+    }
+
     buildFeatures {
-        buildConfig true
+        buildConfig = true
     }
 
     buildTypes {
         release {
-            signingConfig signingConfigs.release
+            signingConfig = signingConfigs.release
             optimization {
                 enable = true
             }
@@ -75,10 +77,10 @@ android {
         includeInApk = false
     }
 
-    lintOptions {
-        disable "InflateParams", "GoogleAppIndexingWarning"
-        enable "NewerVersionAvailable"
-        abortOnError true
+    lint {
+        disable += ["InflateParams", "GoogleAppIndexingWarning"]
+        enable += ["NewerVersionAvailable"]
+        abortOnError = true
     }
 }
 
