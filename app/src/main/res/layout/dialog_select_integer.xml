@@ -1,7 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
+    android:paddingTop="?android:attr/dialogPreferredPadding"
     android:paddingStart="?android:attr/dialogPreferredPadding"
     android:paddingEnd="?android:attr/dialogPreferredPadding" >
 
@@ -10,13 +12,23 @@
         android:layout_height="wrap_content"
         android:orientation="vertical" >
 
+        <!-- replaces the dialog title: label of the input field for screen readers, text set in SelectIntegerDialog -->
+        <TextView
+            android:id="@+id/labelInteger"
+            style="?android:attr/windowTitleStyle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:labelFor="@+id/editInteger"
+            tools:ignore="LabelFor" />
+
         <EditText
             android:id="@+id/editInteger"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:selectAllOnFocus="true"
             android:inputType="number"
-            android:imeOptions="actionDone" />
+            android:imeOptions="actionDone"
+            android:importantForAutofill="no" />
 
     </LinearLayout>
 </ScrollView>

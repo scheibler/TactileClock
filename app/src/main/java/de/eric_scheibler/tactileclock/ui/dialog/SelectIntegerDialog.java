@@ -13,6 +13,8 @@ import android.view.KeyEvent;
 import android.view.LayoutInflater;
 import android.view.View;
 import android.view.ViewGroup;
+import android.view.Window;
+import android.view.WindowManager;
 import android.view.inputmethod.EditorInfo;
 
 import android.widget.Button;
@@ -20,10 +22,11 @@ import android.widget.EditText;
 import android.widget.TextView;
 import android.widget.Toast;
 
+import androidx.core.view.WindowInsetsCompat;
+import androidx.core.view.WindowInsetsControllerCompat;
 import androidx.fragment.app.DialogFragment;
 
 import de.eric_scheibler.tactileclock.R;
-import android.view.inputmethod.InputMethodManager;
 
 
 public class SelectIntegerDialog extends DialogFragment {
@@ -42,7 +45,6 @@ public class SelectIntegerDialog extends DialogFragment {
 
     // Store instance variables
     private IntegerSelector selector;
-    private InputMethodManager imm;
     private Token token;
     private int defaultValue;
 
@@ -67,7 +69,6 @@ public class SelectIntegerDialog extends DialogFragment {
                 && (Activity) context instanceof IntegerSelector) {
             selector = (IntegerSelector) context;
         }
-        imm =(InputMethodManager) context.getSystemService(Context.INPUT_METHOD_SERVICE);
     }
 
     @Override public Dialog onCreateDialog(Bundle savedInstanceState) {
@@ -90,10 +91,18 @@ public class SelectIntegerDialog extends DialogFragment {
                 break;
         }
 
+        AlertDialog.Builder builder = new AlertDialog.Builder(getActivity());
+
         // custom view
+        // inflated with the dialog theme, so that the label looks like a dialog title
         final ViewGroup nullParent = null;
-        LayoutInflater inflater = getActivity().getLayoutInflater();
+        LayoutInflater inflater = getActivity().getLayoutInflater().cloneInContext(builder.getContext());
         View view = inflater.inflate(R.layout.dialog_select_integer, nullParent);
+
+        // the label replaces the dialog title
+        // TalkBack reads it together with the input field, also when the field is not empty
+        TextView labelInteger = (TextView) view.findViewById(R.id.labelInteger);
+        labelInteger.setText(dialogTitle);
 
         editInteger = (EditText) view.findViewById(R.id.editInteger);
         editInteger.setText(
@@ -113,8 +122,7 @@ public class SelectIntegerDialog extends DialogFragment {
             }
         });
 
-        return  new AlertDialog.Builder(getActivity())
-            .setTitle(dialogTitle)
+        AlertDialog dialog = builder
             .setView(view)
             .setPositiveButton(
                     getResources().getString(R.string.dialogOK),
@@ -129,6 +137,14 @@ public class SelectIntegerDialog extends DialogFragment {
                         }
                     })
             .create();
+
+        // show the keyboard as soon as the dialog window has focus
+        editInteger.requestFocus();
+        Window window = dialog.getWindow();
+        if (window != null) {
+            window.setSoftInputMode(WindowManager.LayoutParams.SOFT_INPUT_STATE_ALWAYS_VISIBLE);
+        }
+        return dialog;
     }
 
     @Override public void onStart() {
@@ -151,13 +167,17 @@ public class SelectIntegerDialog extends DialogFragment {
                 }
             });
         }
-        // show keyboard
-        editInteger.post(new Runnable() {
-            @Override public void run() {
-                editInteger.requestFocus();
-                imm.showSoftInput(editInteger, InputMethodManager.SHOW_IMPLICIT);
-            }
-        });
+    }
+
+    @Override public void onDismiss(DialogInterface dialogInterface) {
+        super.onDismiss(dialogInterface);
+        // hide the keyboard after OK, cancel and back
+        // the dialog window is already gone, so the activity window is used
+        if (getActivity() != null) {
+            Window window = getActivity().getWindow();
+            new WindowInsetsControllerCompat(window, window.getDecorView())
+                .hide(WindowInsetsCompat.Type.ime());
+        }
     }
 
     @Override public void onStop() {
