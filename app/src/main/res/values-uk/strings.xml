@@ -76,17 +76,17 @@
     <string name="labelTimeFormatGapHeading">Паузи</string>
     <string name="labelTimeFormatGapDescription">Для спрощення розпізнавання вібросигналів
         передбачено три види пауз різної тривалості:</string>
-    <string name="labelTimeFormatGap1">• []:     коротка пауза між вібраціями у одній цифрі</string>
+    <string name="labelTimeFormatGap1">• []:     коротка пауза між вібраціями в одній цифрі</string>
     <string name="labelTimeFormatGap2">• [&#160;]:   середня пауза для розділення двох цифр у значеннях годин і хвилин</string>
     <string name="labelTimeFormatGap3">• [&#160;&#160;]: довга пауза для розділення значень годин і хвилин</string>
     <string name="labelAdditionalFeaturesHeading">Додаткові функції</string>
     <string name="labelAdditionalFeaturesDescription1">• Постійне інформування про поточний час. Програма може автоматично повідомляти час кожні X хвилин або щогодини.</string>
     <string name="labelAdditionalFeaturesDescription2">• Відтворення сигналів точного часу на початку кожної години, як в ефірі радіостанцій.</string>
     <string name="labelAdditionalFeaturesDescription3">• Використовуйте Tasker для активації вібрації часу:
-        Створіть нове завдання в додатку Tasker, виберіть подію, а потім додайте дію вібрації часу TactileClock з категорії "Plugin".</string>
+        Створіть нове завдання в додатку Tasker, виберіть подію, а потім додайте дію вібрації часу TactileClock з категорії \"Plugin\".</string>
     <string name="labelAdditionalFeaturesDescription4">• Визначення дій програми, якщо ви двічі натиснете кнопку живлення, коли екран
         увімкнено. Програма може повідомити про помилку, поінформувати про поточний час або просто ігнорувати подібні випадки.</string>
-    <string name="labelAdditionalFeaturesDescription5">• Програма завжди працює, навіть після перезавантаження телефона.</string>
+    <string name="labelAdditionalFeaturesDescription5">• Програма завжди працює, навіть після перезавантаження телефону.</string>
 
 
     <!-- settings activity -->
@@ -118,7 +118,7 @@
     <string name="labelFreeSoftware">Ця програма є вільним програмним забезпеченням. Початковий код доступний на GitHub.</string>
     <string name="buttonSourceCode">Початковий код на GitHub</string>
     <string name="labelPrivacyHeading">Конфіденційність</string>
-    <string name="labelPrivacy0">Програма для Android Тактильний годинник не потребує доступу до мережі
+    <string name="labelPrivacy0">Програма для Android Тактильний годинник не потребує доступу до мережі.
         Всі параметри зберігаються виключно на пристрої та нікому не передаються.</string>
     <string name="labelPrivacy1">Програма безоплатна та не містить реклами.</string>
 

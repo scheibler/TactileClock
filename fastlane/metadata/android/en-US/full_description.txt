@@ -4,7 +4,7 @@ This Android app vibrates the current time when the display is locked and you do
 
 How it works
 
-Double-click the power button.  This might take some practice to work reliably. Press slowly and deliberately. If you
+Double-click the power button. This might take some practice to work reliably. Press slowly and deliberately. If you
 double-click too fast the system only recognizes a single click and turns the screen on instead.
 
 The time vibration is structured as follows:
@@ -35,7 +35,7 @@ Leading zeros in the hour and minute fields are omitted.
 
 Gaps:
 
-To simplify the recognition of the vibration pattern, there exist three kind of gaps with different durations:
+To simplify the recognition of the vibration pattern, there exist three kinds of gaps with different durations:
 
 * \[\]: A short gap between vibrations in the same digit
 * \[&nbsp;&nbsp;\]: A medium gap for the separation of two digits within the hour and minute field
@@ -47,7 +47,7 @@ Additional features
 
 * Keep informed about the current time. The app can vibrate the current time automatically every X minutes or every hour.
 * Play the [Greenwich Time Signal](https://en.wikipedia.org/wiki/Greenwich_Time_Signal) at the start of each hour, similar to a radio station.
-* Trigger time vibration with [Tasker](https://play.google.com/store/apps/details?id=net.dinglisch.android.taskerm) (see below for details)
+* Trigger time vibration with [Tasker](https://play.google.com/store/apps/details?id=net.dinglisch.android.taskerm) (see below for details).
 * Decide what to do if you double-click when the display is on. You can choose between a warning vibration and having
   the time vibrated as well.
 * The app starts automatically after the system reboots.
