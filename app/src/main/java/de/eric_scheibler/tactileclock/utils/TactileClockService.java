@@ -452,7 +452,7 @@ public class TactileClockService extends Service {
             .setUsesChronometer(false)
             .setOngoing(true)
             .setContentIntent(pendingIntent)
-            .setSmallIcon(R.drawable.ic_launcher)
+            .setSmallIcon(R.drawable.ic_notification)
             .setContentText(notificationMessage);
 
         // add disable watch action

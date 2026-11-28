@@ -10,4 +10,7 @@
     <!-- links: blue-->
     <color name="link">#0066d6</color>
 
+    <!-- launcher icon background, see artwork/generate_icons.py -->
+    <color name="ic_launcher_background">#2F8A7A</color>
+
 </resources>
