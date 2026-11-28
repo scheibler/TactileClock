@@ -61,9 +61,12 @@
             android:exported="false" >
             <property
                 android:name="android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE"
-                android:value="The service permanently listens for screen on/off intents to detect a power button double click.
+                android:value="Tactile clock, an accessibility feature for blind people to determine the current time in loud surroundings without screen interaction.
+                        The service permanently listens for screen on/off intents to detect a power button double click.
                         If a double click is detected the service vibrates the current time.
-                        It is intended as an accessibility feature for blind people to determine the current time in loud surroundings without screen interaction." />
+                        If the user enables the clock, the service also vibrates the current time in a user-chosen interval
+                        and optionally plays the Greenwich Time Signal at the start of each hour, both scheduled with exact alarms.
+                        On demand, the service vibrates the current time when the user triggers the launcher shortcut or a Tasker action." />
         </service>
 
         <receiver
