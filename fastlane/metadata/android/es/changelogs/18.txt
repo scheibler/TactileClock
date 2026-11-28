@@ -1,3 +1,4 @@
+- Nuevo icono de la aplicación
 - Tamaño de la aplicación reducido
 - Mejoras de la interfaz: áreas táctiles más grandes, espaciado y encabezados uniformes
 - Corregido el cierre de la acción de Tasker

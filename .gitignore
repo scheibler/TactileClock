@@ -41,6 +41,8 @@ proguard/
 /out/
 /captures
 
+# releases are managed by github
+/release
 
 # un-ignore
 #
