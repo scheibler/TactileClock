@@ -2,7 +2,7 @@
 
 
 
-## v2.6.3: Released at 2026-11-28
+## v2.6.3: Released at 2026-11-29
 
 - Enable R8 code and resource shrinking: APK size reduced from 6.3 MB to 1.2 MB
 - Update Android Gradle plugin to 9.5.3, Gradle to 9.9.3 and dependencies (guava 33.8.0, gson 2.15.0)
