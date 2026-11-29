@@ -44,6 +44,16 @@ proguard/
 # releases are managed by github
 /release
 
+# Google Play upload with fastlane: local only, not in git
+# (store texts and images in fastlane/metadata stay in git, F-Droid reads them)
+/Gemfile
+/Gemfile.lock
+/.bundle/
+/vendor/bundle/
+/fastlane/Appfile
+/fastlane/Fastfile
+/fastlane/report.xml
+
 # un-ignore
 #
 # Avoid ignoring Gradle wrapper jar file (.jar files are usually ignored)
